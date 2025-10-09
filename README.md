@@ -75,7 +75,7 @@ The project reflects real-world **DevOps workflows** emphasizing **infrastructur
 ---
 
 ## 🔗 Source Code
-🔹 **Bitbucket Repository:** [VProfile App Source](https://bitbucket.org/awsdevopscicd111/vproapp/src/aws-ci/)  
+🔹 **Bitbucket Repository:** [VProfile App Source](https://bitbucket.org/aws-cicd-project-devops/aws-cicd-vprofile-project/src/main/)  
 Contains the original Java project (`pom.xml`, `src`, and `Jenkinsfile` equivalent build specifications).
 
 ---
